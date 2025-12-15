@@ -10,7 +10,9 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   // Define colors based on the image's aesthetic
   static const Color _primaryColor = Color(0xFFC8AFA5); // A muted, warm tone
-  static const Color _backgroundColor = Color(0xFFF7F4F0); // Off-white/light beige
+  static const Color _backgroundColor = Color(
+    0xFFF7F4F0,
+  ); // Off-white/light beige
   static const Color _textColor = Color(0xFF383838);
 
   // A controller is necessary for TextFormField
@@ -41,7 +43,10 @@ class _LoginScreenState extends State<LoginScreen> {
           hintText: hintText,
           // ignore: deprecated_member_use
           hintStyle: TextStyle(color: _textColor.withOpacity(0.6)),
-          contentPadding: const EdgeInsets.symmetric(vertical: 15.0, horizontal: 20.0),
+          contentPadding: const EdgeInsets.symmetric(
+            vertical: 15.0,
+            horizontal: 20.0,
+          ),
           filled: true,
           fillColor: Colors.white,
           border: OutlineInputBorder(
@@ -51,7 +56,9 @@ class _LoginScreenState extends State<LoginScreen> {
           suffixIcon: isPassword
               ? IconButton(
                   icon: Icon(
-                    _isPasswordVisible ? Icons.visibility : Icons.visibility_off,
+                    _isPasswordVisible
+                        ? Icons.visibility
+                        : Icons.visibility_off,
                     // ignore: deprecated_member_use
                     color: _textColor.withOpacity(0.7),
                   ),
@@ -85,9 +92,9 @@ class _LoginScreenState extends State<LoginScreen> {
               children: <Widget>[
                 // 1. Logo and App Name
                 Image.asset(
-                  "lib/assets/images/home-natural-logo-design-free-vector-removebg-preview.png", // **IMPORTANT: Replace with your actual asset path**
-                  height: 100,
-                  width: 100,
+                  'assets/logo.png', // **IMPORTANT: Replace with your actual asset path**
+                  height: 280,
+                  width: 300,
                 ),
                 const SizedBox(height: 10),
                 const Text(
@@ -137,7 +144,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   child: ElevatedButton(
                     onPressed: () {
                       // Add login logic here
-                     Navigator.pushReplacementNamed(context, '/main');
+                      Navigator.pushReplacementNamed(context, '/main');
                     },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: _primaryColor,
@@ -164,12 +171,14 @@ class _LoginScreenState extends State<LoginScreen> {
                   width: inputAreaWidth,
                   height: 50,
                   child: OutlinedButton(
-                    onPressed: () {    
-
-                    },
+                    onPressed: () {},
                     style: OutlinedButton.styleFrom(
-                      backgroundColor: _backgroundColor, // Background same as Scaffold
-                      side: const BorderSide(color: _primaryColor, width: 2), // Contrasting border
+                      backgroundColor:
+                          _backgroundColor, // Background same as Scaffold
+                      side: const BorderSide(
+                        color: _primaryColor,
+                        width: 2,
+                      ), // Contrasting border
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(10.0),
                       ),
@@ -190,9 +199,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
                 // 6. FORGOT PASSWORD Link
                 TextButton(
-                  onPressed: () {
-                    
-                  },
+                  onPressed: () {},
                   child: const Text(
                     'FORGOT PASSWORD?',
                     style: TextStyle(
